@@ -1,0 +1,37 @@
+# Override fuer Server mit Coolify/Traefik (Ports 80/443 gehoeren Traefik).
+# Start: docker compose -f docker-compose.yml -f docker-compose.traefik.yml up -d --build
+services:
+  web:
+    ports: !reset []
+    networks:
+      - coolify
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=coolify
+      - traefik.http.services.lindermedia.loadbalancer.server.port=3000
+      # Apex: HTTPS
+      - traefik.http.routers.lm-https.rule=Host(`lindermedia.de`)
+      - traefik.http.routers.lm-https.entrypoints=https
+      - traefik.http.routers.lm-https.tls=true
+      - traefik.http.routers.lm-https.tls.certresolver=letsencrypt
+      - traefik.http.routers.lm-https.service=lindermedia
+      # www: HTTPS -> Apex
+      - traefik.http.routers.lm-www.rule=Host(`www.lindermedia.de`)
+      - traefik.http.routers.lm-www.entrypoints=https
+      - traefik.http.routers.lm-www.tls=true
+      - traefik.http.routers.lm-www.tls.certresolver=letsencrypt
+      - traefik.http.routers.lm-www.middlewares=lm-towww
+      - traefik.http.routers.lm-www.service=lindermedia
+      - traefik.http.middlewares.lm-towww.redirectregex.regex=^https://www\.lindermedia\.de/(.*)
+      - traefik.http.middlewares.lm-towww.redirectregex.replacement=https://lindermedia.de/$${1}
+      - traefik.http.middlewares.lm-towww.redirectregex.permanent=true
+      # HTTP -> HTTPS Apex
+      - traefik.http.routers.lm-http.rule=Host(`lindermedia.de`) || Host(`www.lindermedia.de`)
+      - traefik.http.routers.lm-http.entrypoints=http
+      - traefik.http.routers.lm-http.middlewares=lm-redir
+      - traefik.http.middlewares.lm-redir.redirectregex.regex=^https?://(?:www\.)?lindermedia\.de/(.*)
+      - traefik.http.middlewares.lm-redir.redirectregex.replacement=https://lindermedia.de/$${1}
+      - traefik.http.middlewares.lm-redir.redirectregex.permanent=true
+networks:
+  coolify:
+    external: true
