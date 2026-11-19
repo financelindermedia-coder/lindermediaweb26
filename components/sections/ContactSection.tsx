@@ -124,8 +124,8 @@ export default function ContactSection() {
                         lineHeight: 1.75, color: 'rgba(255,255,255,0.6)',
                         textShadow: '0 1px 12px rgba(0,0,0,0.4)',
                     }}>
-                        In einem ersten Gespräch – ohne Verkaufsdruck – finden wir
-                        gemeinsam heraus, wo die Arbeit wirklich beginnen sollte.
+                        In einem ersten Gespräch ohne Verkaufsdruck finden wir
+                        gemeinsam heraus, wo die Arbeit beginnen sollte.
                     </p>
                 </div>
 

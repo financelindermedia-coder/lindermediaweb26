@@ -87,16 +87,16 @@ export default function NovodexPage() {
                 index="01"
                 kicker="NOVODEX · Markenentwicklung · Corporate Identity · Markenarchitektur · Digital Experience"
                 headline={<>Von der Idee zur<br /><strong>eigenständigen Marke.</strong></>}
-                text="Eine Marke entsteht nicht durch ein Logo allein. Sie braucht eine klare Identität, eine durchdachte Positionierung und einen visuellen Auftritt, der ihre Werte und Leistungen unverwechselbar kommuniziert."
-                note="Für NOVODEX wurde eine ganzheitliche Markenentwicklung konzipiert – von der Namensfindung und strategischen Ausrichtung über die Entwicklung der Wortmarke und des Corporate Designs bis hin zur digitalen Markenpräsenz."
+                text="Ein Logo allein macht noch keine Marke. Dazu gehören eine klare Identität, eine durchdachte Positionierung und ein Auftritt, an dem man Werte und Leistungen erkennt."
+                note="Für NOVODEX wurde die Marke von der Namensfindung und strategischen Ausrichtung über Wortmarke und Corporate Design bis zur digitalen Präsenz konzipiert."
                 image="/images/Novodex.webp"
                 alt="Die Wortmarke NOVODEX auf einem Teakdeck neben einer polierten Winsch."
             />
 
             <CaseTrio
-                herausforderung="Ein hochwertiger Yachtdeck-Refit ist ein komplexes Projekt mit vielen Beteiligten, individuellen Anforderungen und zahlreichen Abstimmungsschritten. Die Herausforderung bestand darin, diesen Prozess auch digital verständlich, strukturiert und hochwertig abzubilden."
+                herausforderung="Ein hochwertiger Yachtdeck-Refit ist ein komplexes Projekt mit vielen Beteiligten, individuellen Anforderungen und zahlreichen Abstimmungsschritten. Die Aufgabe war, diesen Prozess auch digital verständlich und übersichtlich abzubilden."
                 ansatz="LinderMedia entwickelte ein durchgängiges Markenkonzept und übersetzte den Refit-Prozess in einen digitalen Auftritt. Im Mittelpunkt standen eine klare Markenidentität, eine hochwertige visuelle Sprache und die Idee eines digitalen Kundenportals, das den Projektablauf nachvollziehbar macht."
-                ergebnis="Eine eigenständige Markenidentität, ein hochwertiger Webauftritt und ein digitales Prozesskonzept, das die Qualität des Handwerks mit einer modernen Kundenerfahrung verbindet."
+                ergebnis="Eine eigenständige Markenidentität, ein Webauftritt und ein digitales Prozesskonzept, das zur Qualität des Handwerks passt."
             />
 
             <CaseChapter
@@ -144,7 +144,7 @@ export default function NovodexPage() {
                 headline={<>Ein Name mit<br /><strong>eigenständigem Charakter.</strong></>}
                 text={[
                     'Die Namensentwicklung bildete einen wichtigen Baustein der Markenstrategie. Ziel war ein prägnanter, international verständlicher Markenname mit technischem Charakter und eigenständiger Wiedererkennbarkeit.',
-                    'Aus der Namensidee NOVODEX entstand eine visuelle Identität, die maritime Handwerkskunst mit moderner Technologie und einem hochwertigen Markenverständnis verbindet.',
+                    'Aus der Namensidee NOVODEX entstand eine visuelle Identität, die maritimes Handwerk und moderne Technologie verbindet.',
                 ]}
                 image="/images/case-novodex-deck-naming.webp"
                 alt="Nahaufnahme einer Deckskante mit hellem Teak und schwarzer Fuge"
@@ -169,7 +169,7 @@ export default function NovodexPage() {
                 headline={<>Eine visuelle Sprache für<br /><strong>Qualität und Präzision.</strong></>}
                 text={[
                     'Das Corporate Design übersetzt die strategische Positionierung in ein eigenständiges visuelles Erscheinungsbild.',
-                    'Eine reduzierte, hochwertige Gestaltung verbindet maritime Anmutung mit technischer Klarheit. Farben, Typografie, Bildsprache und grafische Elemente schaffen einen konsistenten Auftritt über alle Kommunikationskanäle hinweg.',
+                    'Eine reduzierte, hochwertige Gestaltung verbindet maritime Anmutung mit technischer Klarheit. Farben, Typografie, Bildsprache und Grafikelemente halten den Auftritt in allen Kanälen zusammen.',
                 ]}
                 image="/images/case-novodex-deck-design.webp"
                 alt="Graues Yachtdeck mit Teak-Optik, Reling und poliertem Mahagoni-Holz"
@@ -193,9 +193,9 @@ export default function NovodexPage() {
                 eyebrow="Webdesign & digitale Markenpräsenz"
                 headline={<>Die Marke wird<br /><strong>digital erlebbar.</strong></>}
                 text={[
-                    'Die Website übersetzt die Markenidentität in eine digitale Erlebniswelt. Sie verbindet hochwertige Bildsprache, klare Informationsarchitektur und eine moderne Nutzerführung.',
-                    'Im Mittelpunkt stehen die Leistungen, die handwerkliche Qualität und der strukturierte Weg zu einem neuen Yachtdeck.',
-                    'Dabei wurde die digitale Präsenz nicht isoliert betrachtet, sondern als konsequente Fortführung des Corporate Designs entwickelt.',
+                    'Die Website überträgt die Markenidentität ins Digitale, mit starker Bildsprache, klarer Informationsarchitektur und einfacher Nutzerführung.',
+                    'Im Mittelpunkt stehen die Leistungen, die handwerkliche Qualität und der Weg zu einem neuen Yachtdeck.',
+                    'Die Website ist als Fortführung des Corporate Designs entstanden, nicht als eigenes Projekt daneben.',
                 ]}
                 image="/images/case-novodex-deck-web.webp"
                 alt="Yachtdeck mit zwei Winschen, Fugenbild und Mahagoni-Einfassung"
@@ -231,8 +231,8 @@ export default function NovodexPage() {
                 eyebrow="Ergebnis"
                 headline={<>Eine Marke. Ein konsistenter Auftritt.<br /><strong>Eine klare Richtung.</strong></>}
                 text={[
-                    'Aus einer Geschäftsidee wurde ein ganzheitliches Markenkonzept entwickelt. NOVODEX verbindet eine eigenständige Markenidentität mit einem hochwertigen Corporate Design und einer digitalen Strategie, die weit über die klassische Unternehmenswebsite hinausgeht.',
-                    'Das Ergebnis ist ein durchgängiges Konzept, in dem Markenstrategie, Gestaltung, Kommunikation und digitale Prozesse zusammenspielen.',
+                    'Aus einer Geschäftsidee ist ein durchgängiges Markenkonzept geworden. NOVODEX hat eine eigenständige Markenidentität, ein Corporate Design und eine digitale Strategie, die über eine klassische Unternehmenswebsite hinausgeht.',
+                    'Markenstrategie, Gestaltung, Kommunikation und digitale Prozesse greifen darin ineinander.',
                     'NOVODEX – Precision meets craftsmanship.',
                 ]}
                 image="/images/case-novodex-deck-ergebnis.webp"

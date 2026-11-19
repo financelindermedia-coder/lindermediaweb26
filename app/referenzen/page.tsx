@@ -15,11 +15,11 @@ import { BUSINESS, SITE_URL } from '@/lib/site'
 export const metadata: Metadata = {
     title: { absolute: 'Referenzen | LinderMedia' },
     description:
-        'Aus Strategie, Design und digitaler Umsetzung entstehen echte Projekte – die Referenzen und Fallstudien von LinderMedia aus Pottum im Westerwald im Überblick.',
+        'Referenzen und Fallstudien von LinderMedia aus Pottum im Westerwald: Projekte aus Strategie, Design und digitaler Umsetzung im Überblick.',
     alternates: { canonical: '/referenzen' },
     openGraph: {
         title: 'Referenzen | LinderMedia',
-        description: 'Aus Strategie, Design und digitaler Umsetzung entstehen echte Projekte.',
+        description: 'Projekte aus Strategie, Design und digitaler Umsetzung.',
         url: `${SITE_URL}/referenzen`,
         type: 'website',
         images: [`${SITE_URL}/images/og-lindermedia.jpg`],

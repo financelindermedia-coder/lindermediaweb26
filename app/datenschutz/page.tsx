@@ -122,6 +122,7 @@ export default function DatenschutzPage() {
                     Diese Datenschutzerklärung wird bei Bedarf angepasst, um sie an geänderte rechtliche oder
                     technische Rahmenbedingungen anzupassen.
                 </p>
+                <p style={{ ...p, marginTop: '0.8rem' }}>Stand: November 2026</p>
 
             </div>
         </main>

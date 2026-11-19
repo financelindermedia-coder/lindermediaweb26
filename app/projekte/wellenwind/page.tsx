@@ -138,7 +138,7 @@ export default function WellenwindPage() {
                 headline={<>Ein zusammenhängender<br /><strong>Markenauftritt.</strong></>}
                 text={[
                     'Produktdarstellung, Bildwelt und Shop folgen einer gemeinsamen visuellen Richtung. Das ist das sichtbare Ergebnis der dokumentierten Arbeit.',
-                    'Wirkungsdaten oder Geschäftsergebnisse liegen dafür nicht vor – gezeigt wird deshalb die dokumentierte Arbeit.',
+                    'Wirkungsdaten oder Geschäftsergebnisse liegen dafür nicht vor. Gezeigt wird deshalb die dokumentierte Arbeit.',
                 ]}
                 wide
             >

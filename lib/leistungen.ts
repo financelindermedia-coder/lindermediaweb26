@@ -90,7 +90,7 @@ export const LEISTUNGEN: Leistung[] = [
         intro:
             'Bevor ein Unternehmen sichtbarer wird, sollte klar sein, wofür es eigentlich sichtbar sein will.',
         text: [
-            'Markenstrategie bedeutet für uns nicht, ein paar Werte auf ein Blatt zu schreiben. Es geht darum, die Entscheidungen sichtbar zu machen, die später jede Kommunikation tragen:',
+            'Markenstrategie ist bei uns keine Wertetafel. Wir legen die Entscheidungen fest, auf denen später jede Kommunikation beruht:',
             'Wer soll uns verstehen? Was soll hängen bleiben? Was unterscheidet uns wirklich? Und warum sollte jemand genau uns wählen?',
         ],
         umfangTitel: 'Was dazugehört.',
@@ -101,11 +101,11 @@ export const LEISTUNGEN: Leistung[] = [
             },
             {
                 name: 'Zielgruppe',
-                text: 'Wir klären, für wen die Marke relevant ist – und welche Bedürfnisse tatsächlich entscheidend sind.',
+                text: 'Wir klären, für wen die Marke relevant ist – und welche Bedürfnisse wirklich zählen.',
             },
             {
                 name: 'Marken­botschaft',
-                text: 'Wir entwickeln eine Sprache, die nicht nur beschreibt, was ein Unternehmen tut, sondern warum es relevant ist.',
+                text: 'Wir entwickeln eine Sprache, die sagt, warum ein Unternehmen gebraucht wird, und nicht bloß, was es tut.',
             },
             {
                 name: 'Marken­architektur',
@@ -113,7 +113,7 @@ export const LEISTUNGEN: Leistung[] = [
             },
             {
                 name: 'Strategisches Fundament',
-                text: 'Das Ergebnis ist keine Präsentation, die nach dem Workshop verschwindet, sondern eine Grundlage für Design, Website, Content und Marketing.',
+                text: 'Am Ende steht keine Präsentation für die Schublade, sondern eine Grundlage, mit der Design, Website, Content und Marketing arbeiten können.',
             },
         ],
         cases: ['solar-impact-yacht', 'novodex', 'wellenwind', 'marevo'],
@@ -130,8 +130,8 @@ export const LEISTUNGEN: Leistung[] = [
         h1: ['Eine klare Marke', 'braucht eine erkennbare Form.'],
         intro: 'Corporate Design macht Strategie sichtbar.',
         text: [
-            'Ein gutes Design sieht nicht nur gut aus.',
-            'Es macht eine Marke wiedererkennbar, gibt ihr Charakter und sorgt dafür, dass unterschiedliche Medien trotzdem zusammengehören.',
+            'Gutes Design macht eine Marke wiedererkennbar und gibt ihr Charakter.',
+            'Auch wenn die Medien sehr verschieden sind, soll man sofort sehen, dass sie zusammengehören.',
         ],
         umfangTitel: 'Was dazugehört.',
         umfang: [
@@ -147,7 +147,7 @@ export const LEISTUNGEN: Leistung[] = [
         ],
         leitgedanke: {
             headline: 'Ein System, kein Erscheinungsbild.',
-            text: 'Wir entwickeln kein einzelnes Erscheinungsbild, sondern ein System, das auch beim nächsten Projekt noch funktioniert.',
+            text: 'Wir bauen ein System, das auch beim nächsten Projekt noch trägt.',
         },
         cases: ['solar-impact-yacht', 'marevo', 'schaaf-tender', 'wellenwind'],
         ctaFrage: 'Aus Strategie soll Identität werden?',
@@ -164,16 +164,16 @@ export const LEISTUNGEN: Leistung[] = [
         intro:
             'Sie sollte erklären, Vertrauen schaffen und den nächsten Schritt erleichtern.',
         text: [
-            'Eine Website ist kein isoliertes digitales Produkt. Sie ist häufig der Ort, an dem Menschen zum ersten Mal entscheiden, ob sie einer Marke vertrauen.',
-            'Deshalb verbinden wir Strategie, UX, Design, Inhalte, Entwicklung, Performance und SEO.',
+            'Auf der Website entscheiden Menschen oft zum ersten Mal, ob sie einer Marke trauen.',
+            'Darum arbeiten bei uns Strategie, UX, Design, Inhalte, Technik und SEO von Anfang an zusammen.',
         ],
         umfangTitel: 'Was dazugehört.',
         umfang: [
             {
                 name: 'Informations­architektur',
-                text: 'Aus Inhalten wird Orientierung. Wir strukturieren Inhalte so, dass Menschen schnell verstehen, wo sie sind, was relevant ist und welchen nächsten Schritt sie gehen können.',
+                text: 'Wir ordnen Inhalte so, dass Besucher schnell sehen, wo sie sind, was wichtig ist und wie es weitergeht.',
             },
-            { name: 'UX', text: 'Gute Nutzerführung fühlt sich selbstverständlich an.' },
+            { name: 'UX', text: 'Gute Nutzerführung fällt nicht auf.' },
             { name: 'UI Design', text: 'Die Oberfläche macht die Marke sichtbar.' },
             { name: 'Responsive Webdesign' },
             { name: 'Entwicklung' },
@@ -186,7 +186,7 @@ export const LEISTUNGEN: Leistung[] = [
         ],
         leitgedanke: {
             headline: 'Verstehen vor Funktionsumfang.',
-            text: 'Die beste Website ist nicht die mit den meisten Funktionen. Es ist die, die Menschen ohne Umwege verstehen lässt, wo sie sind und warum sie bleiben sollten.',
+            text: 'Eine Website muss nicht viel können. Besucher sollen ohne Umwege verstehen, wo sie sind und warum sich das Bleiben lohnt.',
         },
         cases: ['solar-impact-yacht', 'novodex', 'wellenwind', 'lubrican', 'schaaf-tender'],
         ctaFrage: 'Ihre Website soll mehr erklären als sie zeigt?',
@@ -200,10 +200,9 @@ export const LEISTUNGEN: Leistung[] = [
         seoDescription:
             'Unternehmens-, Produkt- und Lifestyle-Fotografie, die aus der Positionierung einer Marke entsteht – nicht unabhängig davon.',
         h1: ['Bilder sind nicht Dekoration.', 'Sie sind Markenkommunikation.'],
-        intro: 'Gute Fotografie zeigt nicht nur ein Produkt oder einen Menschen.',
+        intro: 'Fotos bestimmen, wie ein Produkt oder ein Mensch wahrgenommen wird.',
         text: [
-            'Sie bestimmt, wie etwas wahrgenommen wird.',
-            'Deshalb entwickeln wir Bildwelten nicht unabhängig von der Marke, sondern aus ihrer Positionierung heraus.',
+            'Wir entwickeln Bildwelten deshalb aus der Positionierung der Marke und nicht losgelöst davon.',
         ],
         umfangTitel: 'Was dazugehört.',
         umfang: [
@@ -228,9 +227,9 @@ export const LEISTUNGEN: Leistung[] = [
         seoDescription:
             'Markenfilm, Produktfilm, Social Video und Motion Design – Bewegtbild aus derselben strategischen Richtung wie der übrige Markenauftritt.',
         h1: ['Bewegung macht sichtbar,', 'was ein Bild nicht erklären kann.'],
-        intro: 'Film verbindet Atmosphäre, Information und Emotion.',
+        intro: 'Film kann Stimmung und Information in einer Szene tragen.',
         text: [
-            'Von Markenfilmen über Produktvideos bis zu Social Content entwickeln wir Bewegtbild aus derselben strategischen Richtung wie den restlichen Markenauftritt.',
+            'Ob Markenfilm, Produktvideo oder Social Content: Wir entwickeln Bewegtbild aus derselben Richtung wie den übrigen Markenauftritt.',
         ],
         umfangTitel: 'Was dazugehört.',
         umfang: [
@@ -256,9 +255,9 @@ export const LEISTUNGEN: Leistung[] = [
             'Produkt-, Architektur- und Yachtvisualisierung: sichtbar machen, was noch nicht gebaut ist – als Grundlage für Entscheidungen und Kommunikation.',
         h1: ['Sichtbar machen,', 'bevor etwas gebaut ist.'],
         intro:
-            '3D-Visualisierung ist nicht nur eine Möglichkeit, etwas schöner darzustellen.',
+            'Mit einer Visualisierung lässt sich entscheiden, bevor ein Produkt, ein Raum oder ein Boot existiert.',
         text: [
-            'Sie kann Entscheidungen ermöglichen, bevor ein Produkt, Raum oder Boot tatsächlich existiert.',
+            'Dafür bilden wir Form, Material und Proportionen so genau ab, wie es die Entscheidung verlangt.',
         ],
         umfangTitel: 'Was dazugehört.',
         umfang: [
@@ -314,7 +313,7 @@ export const LEISTUNGEN: Leistung[] = [
         intro:
             'Marketing funktioniert besser, wenn bereits klar ist, was kommuniziert werden soll und für wen.',
         text: [
-            'Deshalb setzen wir Kampagnen nicht vor die Strategie, sondern darauf auf.',
+            'Deshalb bauen wir Kampagnen auf der Strategie auf.',
         ],
         umfangTitel: 'Was dazugehört.',
         umfang: [
@@ -338,9 +337,9 @@ export const LEISTUNGEN: Leistung[] = [
         seoDescription:
             'Lead-Automatisierung, Formularprozesse, CRM-Anbindung und Content-Workflows: Systeme, die Abläufe vereinfachen statt sie zu verkomplizieren.',
         h1: ['Gute Systeme nehmen Arbeit ab,', 'nicht Verantwortung.'],
-        intro: 'Automatisierung sollte Prozesse vereinfachen, nicht komplizierter machen.',
+        intro: 'Automatisierung lohnt sich, wenn ein Ablauf danach einfacher ist.',
         text: [
-            'Wir verbinden digitale Markenauftritte bei Bedarf mit automatisierten Abläufen für Leads, Content, Kommunikation und interne Prozesse.',
+            'Bei Bedarf verbinden wir den Markenauftritt mit automatisierten Abläufen, etwa für Anfragen, Content, Kommunikation oder interne Prozesse.',
         ],
         umfangTitel: 'Was dazugehört.',
         umfang: [

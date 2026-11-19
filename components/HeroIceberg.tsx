@@ -80,7 +80,7 @@ const LAYERS = [
         name: 'Strategie',
         role: 'gibt Richtung.',
         intro: 'Wofür Sie stehen. Wen Sie erreichen. Warum Sie gewählt werden.',
-        text: 'Wir schärfen Positionierung, Zielgruppe, Botschaft und Markenarchitektur – nicht als theoretisches Konzept, sondern als Grundlage für alles, was danach sichtbar wird.',
+        text: 'Wir schärfen Positionierung, Zielgruppe, Botschaft und Markenarchitektur. Sie sind die Grundlage für alles, was danach sichtbar wird.',
         services: 'Positionierung · Zielgruppen · Botschaften · Markenarchitektur',
         href: '/leistungen#klarheit',
         linkLabel: 'Mehr über Markenstrategie',
@@ -91,7 +91,7 @@ const LAYERS = [
         name: 'Charakter',
         role: 'gibt Form.',
         intro: 'Eine erkennbare Form für Haltung, Sprache und Bildwelt.',
-        text: 'Aus der strategischen Richtung entsteht eine visuelle Identität, die wiedererkennbar ist und über alle Berührungspunkte funktioniert.',
+        text: 'Aus der strategischen Richtung wird eine visuelle Identität, die man wiedererkennt, online wie gedruckt.',
         services: 'Corporate Design · Art Direction · Sprache · Bildwelt',
         href: '/leistungen#charakter',
         linkLabel: 'Mehr über Corporate Design',
@@ -101,8 +101,8 @@ const LAYERS = [
         id: 'markenpraesenz',
         name: 'Markenpräsenz',
         role: 'macht sichtbar.',
-        intro: 'Die Marke muss nicht nur existieren. Sie muss sichtbar werden.',
-        text: 'Websites, Fotografie, Film, Video und 3D übersetzen die Marke in konkrete Erlebnisse – digital, räumlich und visuell.',
+        intro: 'Eine Marke hilft nur, wenn man sie sieht.',
+        text: 'Website, Fotografie, Film, Video und 3D machen die Marke konkret.',
         services: 'Website · Fotografie · Film & Video · 3D · Content',
         href: '/leistungen#praesenz',
         linkLabel: 'Mehr über digitale Präsenz',
@@ -351,7 +351,7 @@ export default function HeroIceberg() {
                             </h2>
                             <p className="hi-panel-text">
                                 Strategie, Design und Markenpräsenz greifen ineinander. Was später
-                                sichtbar wird, beginnt mit Entscheidungen, die vorher getroffen werden.
+                                sichtbar wird, beginnt mit Entscheidungen, die vorher fallen.
                             </p>
                             <Link className="hi-panel-link" href="/methode">
                                 <span>Das Modell im Detail</span><Arrow />

@@ -92,8 +92,8 @@ export default function SolarImpactPage() {
                     eyebrow="Strategischer Gedanke"
                     headline={<>Mit der Veränderung beginnen,<br /><strong>nicht mit der Bauweise.</strong></>}
                     text={[
-                        'Solar Impact wurde als Technologieunternehmen statt als klassischer Yachtbauer positioniert. Die Geschichte beginnt mit der möglichen Veränderung für die Schifffahrt – nicht mit einer technischen Erklärung der Bauweise.',
-                        'Eine neue Technologie braucht nicht nur eine Erklärung, sondern auch einen klaren Platz im Markt und eine Geschichte, die über die unmittelbare Produktentwicklung hinaus verständlich ist.',
+                        'Solar Impact wurde als Technologieunternehmen statt als klassischer Yachtbauer positioniert. Die Geschichte beginnt mit der möglichen Veränderung für die Schifffahrt und nicht mit einer technischen Erklärung der Bauweise.',
+                        'Eine neue Technologie braucht einen klaren Platz im Markt und eine Geschichte, die auch über die Produktentwicklung hinaus verständlich bleibt.',
                     ]}
                     image="/images/case-solarimpact-daemmerung.webp"
                     alt="Solar Impact Yacht in der Dämmerung auf ruhiger See mit leuchtendem Salon"
@@ -130,7 +130,7 @@ export default function SolarImpactPage() {
                     imagePosition="50% 20%"
                     text={[
                         'Die dokumentierte Arbeit zeigt eine strategische Neuausrichtung: Solar Impact Yacht sollte als Technologieunternehmen wahrgenommen werden, das eine neue Perspektive auf die Schifffahrt eröffnet.',
-                        'Ein messbarer oder extern bestätigter Effekt liegt für dieses Projekt nicht vor – gezeigt wird deshalb die dokumentierte Arbeit.',
+                        'Ein messbarer oder extern bestätigter Effekt liegt für dieses Projekt nicht vor. Gezeigt wird deshalb die dokumentierte Arbeit.',
                     ]}
                     wide
                 >

@@ -21,24 +21,24 @@ export default function ProblemSection() {
                 <div className="pbl-cols">
                     <div className="pbl-text reveal" data-reveal>
                         <p>
-                            Viele Unternehmen leisten hervorragende Arbeit. Sie entwickeln hochwertige
-                            Produkte, bieten überzeugende Dienstleistungen und verfügen über jahrelange
-                            Erfahrung. Doch nicht immer wird das auch nach außen sichtbar.
+                            Viele Unternehmen leisten sehr gute Arbeit, mit starken Produkten oder
+                            Dienstleistungen und jahrelanger Erfahrung. Nach außen sieht man das nicht
+                            immer.
                         </p>
                         <p>
-                            Eine Marke muss mehr können, als gut aussehen. Sie muss Vertrauen schaffen,
-                            Werte vermitteln und zeigen, was ein Unternehmen besonders macht.
+                            Eine Marke muss mehr leisten, als gut auszusehen. Sie soll Vertrauen
+                            schaffen und zeigen, was ein Unternehmen besonders macht.
                         </p>
                     </div>
                     <div className="pbl-text reveal" data-reveal>
                         <p>
-                            Genau hier setzt LinderMedia an. Wir entwickeln durchdachte Markenauftritte
-                            und digitale Erlebnisse, die Unternehmen sichtbar machen, ihre Stärken
-                            herausarbeiten und ihre Leistungen überzeugend kommunizieren.
+                            Hier setzen wir an. Wir entwickeln Markenauftritte und digitale Angebote,
+                            die die Stärken eines Unternehmens herausarbeiten und seine Leistungen
+                            verständlich machen.
                         </p>
                         <p className="pbl-strong">
-                            Von der ersten Idee bis zur fertigen Umsetzung verbinden wir Strategie,
-                            Design und moderne Technologien zu einem stimmigen Gesamtauftritt.
+                            Von der ersten Idee bis zur Umsetzung arbeiten Strategie, Design und
+                            Technik bei uns zusammen. Das Ergebnis ist ein Auftritt aus einem Guss.
                         </p>
                     </div>
                 </div>

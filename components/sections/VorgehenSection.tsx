@@ -31,7 +31,7 @@ export default function VorgehenSection() {
                     </h2>
                 </div>
                 <p className="vg-intro reveal" data-reveal>
-                    Keine Schablone. Ein klarer Prozess, dessen Umfang sich nach Ihrer Aufgabe richtet.
+                    Wir arbeiten ohne Schablone. Der Ablauf ist klar, der Umfang richtet sich nach Ihrer Aufgabe.
                 </p>
             </div>
 

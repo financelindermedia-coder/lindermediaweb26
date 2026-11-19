@@ -142,7 +142,7 @@ export default function Home() {
                         headline="Aus einer klaren Richtung wird ein Auftritt, der trägt."
                         boldWords={3}
                         text={[
-                            'Bild, Bewegung und Sprache erzählen dieselbe Geschichte – und machen sichtbar, was eine Marke besonders macht.',
+                            'Bild, Bewegung und Sprache erzählen dieselbe Geschichte und zeigen, was eine Marke besonders macht.',
                         ]}
                         ctaLabel="Projekte ansehen"
                         ctaHref="#projekte"

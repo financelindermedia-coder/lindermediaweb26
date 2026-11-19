@@ -15,8 +15,8 @@ const FELDER = [
     { nr: '02', name: 'Photography',        text: 'Produkt-, Image- und Unternehmensfotografie mit Charakter.',                   bild: '/images/kompetenz-02-photography-schaaf-tender-cockpit.webp', alt: 'Cockpit eines Schaaf-Tenders mit schwarzem Lenkrad und Display vor tiefschwarzem Hintergrund' },
     { nr: '03', name: 'Film & Motion',      text: 'Imagefilme, Produktfilme, Storytelling und visuelle Kommunikation.',            bild: '/images/kompetenz-03-film-motion-audi-r8-werkstatt.webp', alt: 'Roter Audi R8 in einer dunklen Werkstatthalle, daneben ein ausgebauter Motorblock' },
     { nr: '04', name: '3D & Visualization', text: 'Fotorealistische Produktvisualisierungen und digitale Inszenierungen.',         bild: '/images/kompetenz-04-3d-visualization-ravenol-rennwagen.webp', alt: 'Blau-gelber Ravenol-Rennwagen mit goldener Leoparden-Folierung in der Seitenansicht' },
-    { nr: '05', name: 'Digital Experience', text: 'Webdesign, digitale Plattformen und durchdachte Nutzererlebnisse.',             bild: '/images/kompetenz-05-digital-experience-skipper-app.webp', alt: 'Laptop mit der Startseite der Skipper-App auf dunklem Felsgestein' },
-    { nr: '06', name: 'AI & Marketing',     text: 'KI-gestützte Content-Produktion, Marketing und intelligente Automatisierung.',  bild: '/images/kompetenz-06-ai-marketing-wellenwind-hoodies.webp', alt: 'Drei Wellenwind-Hoodies in Hellblau, Weiß und Türkis an Haken vor dunklem Grund' },
+    { nr: '05', name: 'Digital Experience', text: 'Webdesign, digitale Plattformen und Nutzerführung.',        bild: '/images/kompetenz-05-digital-experience-skipper-app.webp', alt: 'Laptop mit der Startseite der Skipper-App auf dunklem Felsgestein' },
+    { nr: '06', name: 'AI & Marketing',     text: 'KI-gestützte Content-Produktion, Marketing und Automatisierung.',  bild: '/images/kompetenz-06-ai-marketing-wellenwind-hoodies.webp', alt: 'Drei Wellenwind-Hoodies in Hellblau, Weiß und Türkis an Haken vor dunklem Grund' },
 ]
 
 /* Schlichte Linien-Icons, 24er-Raster – eines je Feld. */
@@ -104,28 +104,25 @@ export default function KompetenzSection() {
                 </h2>
                 <div className="kmp-lead reveal" data-reveal>
                     <p>
-                        Gute Marken entstehen nicht durch einzelne Maßnahmen, sondern durch das
-                        Zusammenspiel vieler Details.
+                        Eine Marke wirkt durch viele Details, die zusammenpassen.
                     </p>
                     <p>
-                        LinderMedia verbindet strategisches Denken mit kreativer Gestaltung und moderner
-                        Technologie. Wir entwickeln Marken, inszenieren Produkte, erzählen Geschichten in
-                        Film und Fotografie und schaffen digitale Erlebnisse, die Menschen erreichen.
+                        Bei LinderMedia kommen Strategie, Gestaltung und Technik zusammen. Wir entwickeln
+                        Marken, setzen Produkte in Szene, erzählen mit Film und Fotografie und bauen
+                        digitale Angebote.
                     </p>
                     <p>
-                        Dabei betrachten wir nicht nur einzelne Projekte oder Medien, sondern das große
-                        Ganze: Wie wird aus einer Idee eine unverwechselbare Marke? Wie werden komplexe
-                        Produkte verständlich? Und wie lässt sich Kommunikation so gestalten, dass sie
-                        nachhaltig Wirkung entfaltet?
+                        Uns interessiert dabei mehr als das einzelne Projekt. Wie wird aus einer Idee eine
+                        Marke, die man wiedererkennt? Wie werden komplexe Produkte verständlich? Und was
+                        bleibt von der Kommunikation hängen?
                     </p>
                     <p>
-                        Von der Markenentwicklung über Fotografie, Film und 3D-Visualisierung bis hin zu
-                        Webdesign, KI und intelligenten Marketingprozessen entsteht ein durchgängiges
-                        Konzept – individuell auf das Unternehmen und seine Ziele abgestimmt.
+                        Markenentwicklung, Fotografie, Film, 3D, Webdesign, KI und Marketingprozesse
+                        bilden bei uns ein Konzept, das auf das jeweilige Unternehmen und seine Ziele
+                        zugeschnitten ist.
                     </p>
                     <p className="kmp-strong">
-                        Strategie trifft Kreativität. Gestaltung trifft Technologie. Und aus einzelnen
-                        Möglichkeiten wird ein stimmiges Ganzes.
+                        So wird aus vielen Möglichkeiten ein Auftritt, der zusammenpasst.
                     </p>
                 </div>
 

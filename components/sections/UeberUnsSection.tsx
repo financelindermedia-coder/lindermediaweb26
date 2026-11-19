@@ -39,17 +39,17 @@ export default function UeberUnsSection() {
 
                 <div className="mfx-about-text">
                     <p className="mfx-about-p">
-                        LinderMedia ist keine Agentur mit mehreren Ebenen zwischen Idee und
-                        Umsetzung. Sie sprechen direkt mit Andreas Linder – von der ersten Idee
-                        bis zur fertigen Umsetzung, ohne Übergaben dazwischen.
+                        Bei LinderMedia gibt es keine Agenturhierarchie. Sie sprechen direkt mit
+                        Andreas Linder, von der ersten Idee bis zur Umsetzung und ohne Übergaben
+                        dazwischen.
                     </p>
                     {/* Durchgehend Wir-Form wie auf der übrigen Seite. */}
                     <p className="mfx-about-p">
-                        Wir verbinden Markenstrategie, Gestaltung, Fotografie, Film, 3D und
-                        digitale Umsetzung – aus einer Hand, mit einer gemeinsamen Richtung.
+                        Markenstrategie, Gestaltung, Fotografie, Film, 3D und digitale Umsetzung
+                        kommen bei uns aus einer Hand und folgen einer gemeinsamen Richtung.
                     </p>
                     <p className="mfx-about-p mfx-about-strong">
-                        Gute Unternehmen verdienen gute Sichtbarkeit. Nicht mehr Lärm – mehr Klarheit.
+                        Gute Unternehmen sollen so wahrgenommen werden, wie sie wirklich sind.
                     </p>
                     <p className="mfx-name">Andreas Linder <span>· Gründer · LinderMedia</span></p>
                 </div>

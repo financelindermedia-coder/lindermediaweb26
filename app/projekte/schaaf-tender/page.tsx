@@ -72,15 +72,15 @@ export default function SchaafPage() {
                 kicker="Case Study · Markenstrategie · Webstrategie · Screendesign · 3D-Visualisierung · Produktfotografie · Marketing"
                 headline={<>Produkte, die<br /><strong>für sich sprechen.</strong></>}
                 meta="Schaaf Yachtbau"
-                text="Ein hochwertiger Tender ist mehr als ein Beiboot. Er verbindet Funktion, Design und technische Präzision. Für Schaaf Yachtbau entstand ein Marken- und Kommunikationsauftritt, der genau diese Eigenschaften sichtbar macht – digital, visuell und in klassischen Printmedien."
+                text="Ein Tender dieser Klasse ist mehr als ein Beiboot: Funktion, Design und technische Präzision kommen zusammen. Für Schaaf Yachtbau entstand ein Marken- und Kommunikationsauftritt, der das digital, visuell und im Print zeigt."
                 image="/images/case-schaaf-hero-2.webp"
                 alt="Ein dunkler Schaaf-Tender schiebt sich in voller Fahrt durch die Gischt, der Rumpf hebt sich aus dem Wasser."
             />
 
             <CaseTrio
-                herausforderung="Ein hochwertiger Superyacht-Tender sollte nicht allein über seine technischen Eigenschaften, sondern vor allem über Design, Verarbeitung und besondere Details erlebbar werden."
-                ansatz="LinderMedia entwickelte eine visuelle Präsentation, die den Charakter des Tenders in den Mittelpunkt stellt. Durch hochwertige Visualisierungen, eine gezielte Bildsprache und ein darauf abgestimmtes Screendesign wurden Form, Materialität und Details wirkungsvoll inszeniert."
-                ergebnis="Ein eigenständiger digitaler Markenauftritt mit einer hochwertigen Produktinszenierung, der die Besonderheiten des Tenders sichtbar macht und seine Positionierung im Premiumsegment unterstützt."
+                herausforderung="Ein Superyacht-Tender sollte nicht allein über technische Daten erlebbar werden, sondern vor allem über Design, Verarbeitung und besondere Details."
+                ansatz="LinderMedia entwickelte eine visuelle Präsentation, die den Charakter des Tenders in den Mittelpunkt stellt. Visualisierungen, Bildsprache und Screendesign sind aufeinander abgestimmt und setzen Form, Material und Details in Szene."
+                ergebnis="Ein eigenständiger digitaler Markenauftritt mit einer Produktinszenierung, die die Besonderheiten des Tenders zeigt und zu seiner Positionierung im Premiumsegment passt."
             />
 
             <CaseChapter
@@ -88,8 +88,8 @@ export default function SchaafPage() {
                 eyebrow="Die Ausgangslage"
                 headline={<>Ein Produkt mit Charakter.<br /><strong>Ein Auftritt mit Anspruch.</strong></>}
                 text={[
-                    'Schaaf Yachtbau entwickelt hochwertige Tender für anspruchsvolle Yachtbesitzer. Die Besonderheiten liegen nicht allein in den technischen Daten, sondern vor allem in der Konstruktion, den verwendeten Materialien und den individuellen Ausstattungsmöglichkeiten.',
-                    'Die Herausforderung bestand darin, diese Qualität auch in der Kommunikation erlebbar zu machen. Das Produkt sollte nicht einfach präsentiert, sondern verständlich, hochwertig und emotional inszeniert werden.',
+                    'Schaaf Yachtbau entwickelt Tender für anspruchsvolle Yachtbesitzer. Die Besonderheiten liegen weniger in den technischen Daten als in der Konstruktion, den Materialien und den individuellen Ausstattungsmöglichkeiten.',
+                    'Diese Qualität sollte auch in der Kommunikation erlebbar werden. Das Produkt sollte nicht bloß gezeigt, sondern verständlich und mit Gefühl inszeniert werden.',
                 ]}
                 image="/images/case-schaaf-ausgangslage-2.webp"
                 alt="Blick vom Teakdeck einer Superyacht: Der Tender fährt längsseits vorbei, im Hintergrund liegt eine weitere Yacht vor der bewaldeten Küste."
@@ -116,8 +116,8 @@ export default function SchaafPage() {
                     headline={<>Eine Website,<br /><strong>die das Produkt versteht.</strong></>}
                     text={[
                         'Das Screendesign übersetzt die gestalterische und technische Qualität der Tender in eine klare digitale Bildsprache.',
-                        'Großzügige Bildwelten, reduzierte Gestaltung und eine nachvollziehbare Informationsarchitektur geben den Produkten den Raum, den sie verdienen.',
-                        'Produktmerkmale, Ausstattungsoptionen, Materialien und technische Besonderheiten werden strukturiert vermittelt. So wird aus einer klassischen Unternehmenswebsite eine digitale Präsentationsfläche für die Marke und ihre Produkte.',
+                        'Große Bilder, reduzierte Gestaltung und eine nachvollziehbare Informationsarchitektur geben den Produkten Raum.',
+                        'Produktmerkmale, Ausstattungsoptionen, Materialien und technische Besonderheiten sind übersichtlich aufbereitet. Die Website ist damit mehr als eine klassische Unternehmensseite: Sie präsentiert Marke und Produkte.',
                     ]}
                     image="/images/case-schaaf-cockpit-2.webp"
                     alt="Cockpit eines Schaaf-Tenders mit schwarzem Lenkrad und Display vor tiefschwarzem Hintergrund"
@@ -131,7 +131,7 @@ export default function SchaafPage() {
                     text={[
                         '3D-Visualisierungen machen die Tender unabhängig von Produktionsstand und Aufnahmebedingungen erlebbar.',
                         'Unterschiedliche Perspektiven, Materialvarianten, Farbkombinationen und Ausstattungsdetails lassen sich bereits vor dem fertigen Produkt darstellen.',
-                        'Die Visualisierungen dienen nicht nur der Präsentation, sondern auch als Grundlage für gestalterische und konzeptionelle Entscheidungen.',
+                        'Die Visualisierungen präsentieren die Tender und dienen zugleich als Grundlage für gestalterische und konzeptionelle Entscheidungen.',
                     ]}
                     image="/images/case-schaaf-varianten-2.webp"
                     alt="3D-Visualisierung eines schwarzen Tenders mit grünen Akzenten und der Nummer 15"
@@ -143,8 +143,8 @@ export default function SchaafPage() {
                     eyebrow="Produktfotografie"
                     headline={<>Details, die<br /><strong>den Unterschied machen.</strong></>}
                     text={[
-                        'Hochwertige Produktfotografie zeigt, was eine Visualisierung allein nicht vermitteln kann: echte Materialien, Oberflächen, Verarbeitung und die Wirkung des Produkts im Wasser.',
-                        'Die Bildsprache verbindet technische Präzision mit emotionaler Inszenierung. So entstehen Motive für Website, Verkaufsunterlagen und Marketingkommunikation.',
+                        'Produktfotografie zeigt, was eine Visualisierung allein nicht kann: echte Materialien, Oberflächen, Verarbeitung und die Wirkung des Produkts im Wasser.',
+                        'Die Bildsprache hält technische Präzision und Stimmung zusammen. Daraus entstehen Motive für Website, Verkaufsunterlagen und Marketing.',
                     ]}
                     image="/images/case-schaaf-ergebnis-2.webp"
                     alt="Weißer Schaaf-Tender in Fahrt vor bewaldeter Küste"
@@ -156,8 +156,8 @@ export default function SchaafPage() {
                     eyebrow="Marketing und Kommunikation"
                     headline={<>Aus Produktqualität wird<br /><strong>Markenkommunikation.</strong></>}
                     text={[
-                        'Ein konsistenter Markenauftritt endet nicht bei der Website.',
-                        'Die visuelle Gestaltung und die entwickelten Kommunikationsmittel schaffen eine einheitliche Grundlage für die Präsentation der Produkte – von digitalen Medien über Verkaufsbroschüren bis hin zu Produktdokumentationen und Manuals.',
+                        'Der Markenauftritt endet nicht bei der Website.',
+                        'Gestaltung und Kommunikationsmittel bilden eine einheitliche Grundlage für die Präsentation der Produkte, von digitalen Medien über Verkaufsbroschüren bis zu Produktdokumentationen und Manuals.',
                     ]}
                     image="/images/case-schaaf-print-bg-4.webp"
                     alt="Aufgeschlagene Schaaf-Broschüre mit Tender-Abbildungen auf dunklem Grund"
@@ -169,7 +169,7 @@ export default function SchaafPage() {
                     eyebrow="Das Ergebnis"
                     headline={<>Ein Auftritt<br /><strong>aus einem Guss.</strong></>}
                     text={[
-                        'Strategie, Screendesign, Visualisierung und Fotografie greifen ineinander. Das Ergebnis ist eine Produktkommunikation, die technische Eigenschaften verständlich macht und den gestalterischen Anspruch von Schaaf Yachtbau transportiert.',
+                        'Strategie, Screendesign, Visualisierung und Fotografie greifen ineinander. Das Ergebnis ist eine Produktkommunikation, die technische Eigenschaften verständlich macht und den gestalterischen Anspruch von Schaaf Yachtbau zeigt.',
                     ]}
                     image="/images/case-schaaf-visualisierung-2.webp"
                     alt="Visualisierung eines weißen Tenders mit blauem Streifen im Studiolicht"

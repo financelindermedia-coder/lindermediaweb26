@@ -82,7 +82,7 @@ export default function MarevoPage() {
                 kicker="Entwurf · Markenentwicklung · Leitidee · Bildwelt · Screendesign"
                 headline={<>Weiter<br /><strong>statt schneller.</strong></>}
                 meta="Marèvo · Segelyacht im Premium-Segment"
-                text="Der Entwurf positioniert Marèvo über Stimmigkeit, Ausdauer und Zurückhaltung – nicht über Länge oder Tempo."
+                text="Der Entwurf positioniert Marèvo über Stimmigkeit, Ausdauer und Zurückhaltung statt über Länge oder Tempo."
                 note="Gestalterischer Entwurf: Markenidee, Bildwelt und Screendesign."
                 image="/images/case-marevo-hero.webp"
                 ki
@@ -90,7 +90,7 @@ export default function MarevoPage() {
             />
 
             <CaseTrio
-                herausforderung="Eine Premium-Segelyacht wird meist über Länge, Fläche und Tempo erzählt. Die Aufgabe des Entwurfs war, einen Maßstab zu finden, der darüber hinausgeht und die Yacht unverwechselbar macht."
+                herausforderung="Eine Premium-Segelyacht wird meist über Länge, Fläche und Tempo erzählt. Die Aufgabe des Entwurfs war, einen Maßstab zu finden, der darüber hinausgeht und die Yacht von anderen abhebt."
                 ansatz="LinderMedia entwickelte die Leitidee „Weiter statt schneller“ und übersetzte sie in Markenbild, Bildwelt und Screendesign. Stimmigkeit, Ausdauer und Zurückhaltung geben dem Auftritt eine klare Haltung."
                 ergebnis="Ein gestalterischer Entwurf mit eigener Markenidee, durchgängiger Bildwelt und Screendesign, der Marèvo über Haltung statt über Kennzahlen positioniert."
             />

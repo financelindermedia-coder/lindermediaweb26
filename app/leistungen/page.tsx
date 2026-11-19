@@ -107,7 +107,7 @@ const WIRKUNG: { reihen: SystemKnoten[][]; kanten: SystemKante[] } = {
 export const metadata: Metadata = {
     title: { absolute: 'Leistungen: Klarheit, Charakter, Präsenz, Wirkung | LinderMedia' },
     description:
-        'Markenstrategie, Corporate Design, Webdesign und Sichtbarkeit greifen bei LinderMedia als ein zusammenhängendes System ineinander – nicht als Einzelleistungen.',
+        'Markenstrategie, Corporate Design, Webdesign und Sichtbarkeit greifen bei LinderMedia als ein zusammenhängendes System ineinander, nicht als Einzelleistungen.',
     alternates: { canonical: '/leistungen' },
     openGraph: {
         title: 'Leistungen: Klarheit, Charakter, Präsenz, Wirkung | LinderMedia',
@@ -171,8 +171,8 @@ export default function LeistungenPage() {
             <LeistungHero
                 eyebrow="Wie wir arbeiten"
                 h1={['Alles greift', 'ineinander.']}
-                intro="Eine starke Marke entsteht nicht aus einer einzelnen Leistung."
-                text={['Sondern aus Bausteinen, die zusammen funktionieren.']}
+                intro="Eine starke Marke besteht aus Bausteinen, die zusammenarbeiten."
+                text={['Keine einzelne Leistung trägt sie allein.']}
             />
 
             <LeistungenScroller />
@@ -203,7 +203,7 @@ export default function LeistungenPage() {
                     id="praesenz"
                     index="03"
                     titel="Die Marke wird sichtbar."
-                    lead="Webdesign, Websites, Fotografie, Film, Video und 3D übersetzen die Marke in konkrete Erlebnisse."
+                    lead="Webdesign, Websites, Fotografie, Film, Video und 3D machen die Marke konkret."
                     reihen={PRAESENZ.reihen}
                     kanten={PRAESENZ.kanten}
                 />
@@ -212,7 +212,7 @@ export default function LeistungenPage() {
                     id="wirkung"
                     index="04"
                     titel="Sichtbarkeit wird zum Ergebnis."
-                    lead="SEO, Content, Marketing, Ads und Automatisierung sorgen dafür, dass die Marke gefunden wird und etwas bewegt."
+                    lead="SEO, Content, Marketing, Ads und Automatisierung sorgen dafür, dass die Marke gefunden wird und Wirkung zeigt."
                     reihen={WIRKUNG.reihen}
                     kanten={WIRKUNG.kanten}
                 />
@@ -221,7 +221,7 @@ export default function LeistungenPage() {
             <LeistungLeitgedanke
                 label="Klarheit. Charakter. Präsenz. Wirkung."
                 headline="Das Ganze ist mehr als die Einzelteile."
-                text="Wenn Strategie, Identität, Präsenz und Sichtbarkeit zusammenspielen, entsteht eine Marke, die nicht nur gut aussieht, sondern funktioniert."
+                text="Wenn Strategie, Identität, Präsenz und Sichtbarkeit zusammenarbeiten, sieht die Marke nicht nur gut aus, sie funktioniert auch."
             />
 
             <LeistungOutro frage="Vier Bereiche. Ein System." label="Projekt besprechen" />

@@ -101,7 +101,7 @@ export default function LubriCanPage() {
                     headline={<>Wirkung zuerst,<br /><strong>Technik dort, wo sie hilft.</strong></>}
                     text={[
                         'Nicht mit einer langen Liste technischer Eigenschaften beginnen: Das Produkt soll zuerst im Anwendungskontext verständlich werden. Technische Details folgen dort, wo sie bei der Orientierung oder Auswahl helfen.',
-                        'Das ist die Leitlinie der Kommunikation – keine Aussage über die Wirkung des Produkts selbst.',
+                        'Das ist die Leitlinie der Kommunikation und keine Aussage über die Wirkung des Produkts selbst.',
                     ]}
                     image="/images/case-lubrican-strategie.webp"
                     alt="Freigestellter Motorblock neben der Wortmarke LubriCan auf schwarzem Grund"
@@ -123,7 +123,7 @@ export default function LubriCanPage() {
                         },
                         {
                             titel: 'Produktdarstellung und technische Information verbunden',
-                            text: 'Das Produktdetail neben dem Motorblock verbindet das Produkt mit der Technik, auf die es wirkt – so entsteht Orientierung, ohne dass die Technik zur Liste wird.',
+                            text: 'Das Produktdetail neben dem Motorblock verbindet das Produkt mit der Technik, auf die es wirkt. So entsteht Orientierung, ohne dass die Technik zur Liste wird.',
                         },
                         {
                             titel: 'Den Shop als Informationsweg gezeigt',
@@ -164,7 +164,7 @@ export default function LubriCanPage() {
                     headline={<>Ein zusammenhängender<br /><strong>Marken- und Produktauftritt.</strong></>}
                     text={[
                         'Produktdarstellung, Markenauftritt und Shop führen die Leitlinie zu einem zusammenhängenden Auftritt zusammen.',
-                        'Ein messbarer Effekt ist für dieses Projekt nicht belegt – gezeigt wird deshalb die dokumentierte Arbeit.',
+                        'Ein messbarer Effekt ist für dieses Projekt nicht belegt. Gezeigt wird deshalb die dokumentierte Arbeit.',
                     ]}
                     image="/images/case-lubrican-ergebnis.webp"
                     alt="Leuchtende LubriCan-Wortmarke mit Blendenzeichen und dem Claim „…läuft besser“ auf dunklem Raster"

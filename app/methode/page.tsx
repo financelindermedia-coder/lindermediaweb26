@@ -106,8 +106,8 @@ export default function MethodePage() {
                     Was eine Marke sichtbar macht, <strong>beginnt unter der Oberfläche.</strong>
                 </h1>
                 <p className="mp-lead">
-                    Ein starker Auftritt entsteht nicht durch einzelne Maßnahmen. Er entsteht, wenn
-                    Strategie, Charakter, Markenpräsenz und Wirkung zusammenarbeiten.
+                    Ein starker Auftritt braucht mehr als einzelne Maßnahmen: Strategie, Charakter,
+                    Markenpräsenz und Wirkung müssen zusammenarbeiten.
                 </p>
                 <Link className="mp-btn" href="/#contact">Projekt besprechen <Arrow /></Link>
             </header>
@@ -171,8 +171,7 @@ export default function MethodePage() {
                 <p className="mp-p mp-p--gross">
                     Eine hochwertige Website kann ins Leere laufen, wenn Zielgruppe und Botschaft unklar sind.
                     Eine gute Strategie bleibt unsichtbar, wenn sie nicht in Gestaltung, Inhalte und digitale
-                    Kontaktpunkte übersetzt wird. Deshalb betrachten wir nicht nur einzelne Maßnahmen, sondern
-                    die Verbindung zwischen ihnen.
+                    Kontaktpunkte übersetzt wird. Darum schauen wir auf die Verbindung zwischen den Maßnahmen.
                 </p>
             </section>
 

@@ -13,22 +13,22 @@ export type FaqItem = { q: string; a: string }
 export const FAQ: FaqItem[] = [
     {
         q: 'Woran erkenne ich, dass meine Marke ein Klarheitsproblem hat?',
-        a: 'Die Symptome zeigen sich meist an anderer Stelle: Angebote werden über den Preis verglichen, Kunden verstehen die Unterschiede zum Wettbewerb nicht, Marketing erzeugt Aufmerksamkeit, aber nicht die richtigen Anfragen. Oft ist nicht die Leistung das Problem – sondern die Wahrnehmung.',
+        a: 'Die Symptome zeigen sich meist woanders: Angebote werden über den Preis verglichen, Kunden sehen keinen Unterschied zum Wettbewerb, und das Marketing bringt Aufmerksamkeit, aber nicht die richtigen Anfragen. Oft liegt das Problem nicht in der Leistung, sondern in der Wahrnehmung.',
     },
     {
         q: 'Wie läuft die Zusammenarbeit ab?',
-        a: 'Sie sprechen direkt mit der Person, die Strategie, Gestaltung und Umsetzung begleitet. Zuerst klären wir das Fundament: Positionierung, Zielgruppe, Botschaft und die Rolle der Marke. Darauf bauen die sichtbaren Maßnahmen auf – beispielsweise Corporate Design, Website, Fotografie, Film, SEO, Content oder digitale Systeme. Der konkrete Umfang richtet sich nach der Aufgabe, nicht nach einem vorgefertigten Paket.',
+        a: 'Sie sprechen direkt mit der Person, die Strategie, Gestaltung und Umsetzung begleitet. Zuerst klären wir das Fundament: Positionierung, Zielgruppe, Botschaft und die Rolle der Marke. Darauf bauen die sichtbaren Maßnahmen auf, zum Beispiel Corporate Design, Website, Fotografie, Film, SEO, Content oder digitale Systeme. Der konkrete Umfang richtet sich nach der Aufgabe, nicht nach einem vorgefertigten Paket.',
     },
     {
         q: 'Für wen ist LinderMedia gedacht?',
-        a: 'Für Unternehmen, die in ihrer Sache gut sind und trotzdem nicht so wahrgenommen werden, wie sie es verdienen. Besonders dort, wo Leistungen erklärungsbedürftig sind, Unterschiede schwer sichtbar werden oder mehrere Kommunikationsmaßnahmen bisher kein gemeinsames Bild ergeben. Ob technisches Unternehmen, Dienstleister, Handwerksbetrieb, Produktmarke oder Premium-Anbieter: Entscheidend ist nicht die Branche, sondern die Aufgabe.',
+        a: 'Für Unternehmen, die in ihrer Sache gut sind und trotzdem nicht so wahrgenommen werden, wie sie es verdienen. Besonders dort, wo Leistungen erklärungsbedürftig sind, Unterschiede schwer sichtbar werden oder mehrere Kommunikationsmaßnahmen bisher kein gemeinsames Bild ergeben. Ob technisches Unternehmen, Dienstleister, Handwerksbetrieb, Produktmarke oder Premium-Anbieter: Die Branche spielt kaum eine Rolle, es kommt auf die Aufgabe an.',
     },
     {
         q: 'Entwickelt LinderMedia nur Marken oder auch Websites?',
-        a: 'Beides. Der Unterschied liegt darin, dass die Website nicht isoliert betrachtet wird. Wenn wir eine Website entwickeln, betrachten wir gleichzeitig Positionierung, Nutzerführung, Inhalte, visuelle Identität, Performance und die Rolle der Website innerhalb des gesamten Markenauftritts. So entsteht keine schöne Einzelmaßnahme, sondern ein digitaler Auftritt, der zur Marke passt.',
+        a: 'Beides. Eine Website entsteht bei uns nie für sich allein: Wir klären gleichzeitig Positionierung, Nutzerführung, Inhalte, visuelle Identität und Performance und fragen, welche Rolle sie im gesamten Markenauftritt spielt. So passt sie zur Marke, statt als schöne Einzelmaßnahme danebenzustehen.',
     },
     {
         q: 'Was passiert nach dem ersten Gespräch?',
-        a: 'Zunächst einmal nichts, was Sie nicht möchten. Das erste Gespräch dient dazu, die Ausgangslage zu verstehen und herauszufinden, wo die eigentliche Aufgabe liegt. Wenn daraus ein gemeinsames Projekt entstehen soll, definieren wir anschließend Umfang, Ziele, Vorgehen und die nächsten Schritte. Ohne unnötige Verkaufsrunden und ohne vorgefertigtes Paket.',
+        a: 'Zunächst einmal nichts, was Sie nicht möchten. Das erste Gespräch dient dazu, die Ausgangslage zu verstehen und herauszufinden, wo die eigentliche Aufgabe liegt. Wenn daraus ein gemeinsames Projekt entstehen soll, definieren wir anschließend Umfang, Ziele, Vorgehen und die nächsten Schritte. Verkaufsrunden gibt es dabei nicht.',
     },
 ]
