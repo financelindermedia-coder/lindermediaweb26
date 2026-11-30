@@ -107,7 +107,6 @@ export function LeistungDock() {
 
 export default function LeistungSystem({
     id,
-    index,
     titel,
     lead,
     reihen,
@@ -115,7 +114,6 @@ export default function LeistungSystem({
 }: {
     /** Anker fuer Direktlinks, z. B. `/leistungen#praesenz`. */
     id?: string
-    index: string
     titel: string
     /** Kurzer Absatz zwischen Headline und Graph (ein bis zwei Saetze). */
     lead?: string
@@ -154,10 +152,6 @@ export default function LeistungSystem({
         <section id={id} className="csx csx-chapter csx-wide lsy" ref={sectionRef}>
             <div className="csx-inner">
                 <div className="csx-body lst-body">
-                    <p className="csx-num reveal" data-reveal>
-                        {index}
-                        <span className="csx-num-rule" aria-hidden="true" />
-                    </p>
                     <h2 className="csx-h2 reveal" data-reveal>{titel}</h2>
                     {lead && <p className="csx-p lsy-lead reveal" data-reveal>{lead}</p>}
 

@@ -85,14 +85,9 @@ export const AREA_SERVED = [
  */
 export const CORE_SERVICES = [
     {
-        name: 'Strategie',
+        name: 'Wirkung',
         description:
-            'Gibt Richtung: Positionierung, Zielgruppe, Botschaft und Markenarchitektur.',
-    },
-    {
-        name: 'Charakter',
-        description:
-            'Gibt Form: Corporate Design, Art Direction, Sprache und Bildwelt.',
+            'Bringt Ergebnisse: SEO, Marketing, Ads und Automatisierung.',
     },
     {
         name: 'Markenpräsenz',
@@ -100,9 +95,14 @@ export const CORE_SERVICES = [
             'Macht sichtbar: Website, Fotografie, Film & Video, 3D-Visualisierung und Content.',
     },
     {
-        name: 'Wirkung',
+        name: 'Charakter',
         description:
-            'Bringt Ergebnisse: SEO, Marketing, Ads und Automatisierung.',
+            'Gibt Form: Corporate Design, Art Direction, Sprache und Bildwelt.',
+    },
+    {
+        name: 'Strategie',
+        description:
+            'Gibt Richtung: Positionierung, Zielgruppe, Botschaft und Markenarchitektur.',
     },
 ]
 

@@ -16,7 +16,7 @@ import './methode.css'
 
 const TITLE = 'Die Methode: das Eisberg-Modell | LinderMedia'
 const DESCRIPTION =
-    'Strategie, Charakter, Markenpräsenz und Wirkung: Wie LinderMedia aus Komplexität eine klare Marke macht – das Eisberg-Modell im Überblick.'
+    'Wirkung, Markenpräsenz, Charakter und Strategie: Wie LinderMedia aus Komplexität eine klare Marke macht – das Eisberg-Modell im Überblick.'
 
 export const metadata: Metadata = {
     title: { absolute: TITLE },
@@ -33,32 +33,28 @@ export const metadata: Metadata = {
 
 const EBENEN = [
     {
-        nr: '01',
-        name: 'Strategie',
-        rolle: 'gibt Richtung.',
-        arbeit: 'Positionierung, Zielgruppe, Botschaft und Markenarchitektur.',
-        nutzen: 'Es wird klar, wofür die Marke steht, wen sie erreichen soll und warum sie relevant ist.',
+        name: 'Wirkung',
+        rolle: 'bringt Ergebnisse.',
+        arbeit: 'SEO, Marketing, Ads, Automatisierung und Weiterentwicklung.',
+        nutzen: 'Die Marke kann die richtigen Menschen erreichen und aus ihren Maßnahmen lernen.',
     },
     {
-        nr: '02',
-        name: 'Charakter',
-        rolle: 'gibt Form.',
-        arbeit: 'Corporate Design, Sprache, Art Direction und Bildwelt.',
-        nutzen: 'Die strategische Richtung erhält eine eigene, wiedererkennbare Ausdrucksform.',
-    },
-    {
-        nr: '03',
         name: 'Markenpräsenz',
         rolle: 'macht sichtbar.',
         arbeit: 'Website, Fotografie, Film und Video, 3D und Content.',
         nutzen: 'Die Marke wird an ihren wichtigen Kontaktpunkten erlebbar.',
     },
     {
-        nr: '04',
-        name: 'Wirkung',
-        rolle: 'bringt Ergebnisse.',
-        arbeit: 'SEO, Marketing, Ads, Automatisierung und Weiterentwicklung.',
-        nutzen: 'Die Marke kann die richtigen Menschen erreichen und aus ihren Maßnahmen lernen.',
+        name: 'Charakter',
+        rolle: 'gibt Form.',
+        arbeit: 'Corporate Design, Sprache, Art Direction und Bildwelt.',
+        nutzen: 'Die strategische Richtung erhält eine eigene, wiedererkennbare Ausdrucksform.',
+    },
+    {
+        name: 'Strategie',
+        rolle: 'gibt Richtung.',
+        arbeit: 'Positionierung, Zielgruppe, Botschaft und Markenarchitektur.',
+        nutzen: 'Es wird klar, wofür die Marke steht, wen sie erreichen soll und warum sie relevant ist.',
     },
 ]
 
@@ -106,8 +102,8 @@ export default function MethodePage() {
                     Was eine Marke sichtbar macht, <strong>beginnt unter der Oberfläche.</strong>
                 </h1>
                 <p className="mp-lead">
-                    Ein starker Auftritt braucht mehr als einzelne Maßnahmen: Strategie, Charakter,
-                    Markenpräsenz und Wirkung müssen zusammenarbeiten.
+                    Ein starker Auftritt braucht mehr als einzelne Maßnahmen: Wirkung, Markenpräsenz,
+                    Charakter und Strategie müssen zusammenarbeiten.
                 </p>
                 <Link className="mp-btn" href="/#contact">Projekt besprechen <Arrow /></Link>
             </header>
@@ -118,7 +114,7 @@ export default function MethodePage() {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                         src="/frames-hero/f_193.webp"
-                        alt="Ein Eisberg im Querschnitt: über der Wasserlinie die sichtbare Spitze, darunter vier getrennte, durch orange Linien verbundene Schichten – Strategie, Charakter, Markenpräsenz und Wirkung."
+                        alt="Ein Eisberg im Querschnitt: über der Wasserlinie die sichtbare Spitze für die Wirkung, darunter drei getrennte, durch orange Linien verbundene Schichten – Markenpräsenz, Charakter und ganz unten die Strategie."
                         width={1280}
                         height={720}
                         loading="eager"
@@ -136,7 +132,7 @@ export default function MethodePage() {
                     </p>
                     <ol className="mp-kurz">
                         {EBENEN.map((e) => (
-                            <li key={e.nr}><span>{e.nr}</span> {e.name} <em>{e.rolle}</em></li>
+                            <li key={e.name}>{e.name} <em>{e.rolle}</em></li>
                         ))}
                     </ol>
                 </div>
@@ -149,8 +145,7 @@ export default function MethodePage() {
                 </h2>
                 <div className="mp-grid">
                     {EBENEN.map((e) => (
-                        <article key={e.nr} className="mp-card">
-                            <p className="mp-card-nr">{e.nr}</p>
+                        <article key={e.name} className="mp-card">
                             <h3 className="mp-card-h">{e.name} <strong>{e.rolle}</strong></h3>
                             <dl>
                                 <dt>Arbeit</dt>

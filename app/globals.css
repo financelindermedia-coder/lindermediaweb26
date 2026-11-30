@@ -423,7 +423,6 @@ section {
 a.ped-arrow:hover { background: #ff6b35; border-color: #ff6b35; color: #0b1820; }
 .ped-accent .ped-arrow { border-color: rgba(11, 24, 30, 0.35); color: #0b1820; }
 .ped-accent a.ped-arrow:hover { background: #0b1820; border-color: #0b1820; color: #ff6b35; }
-.ped-accent .ped-num { color: rgba(11, 24, 30, 0.16); }
 
 /* Sektion mit Hintergrundbild (dunkel abgedunkelt, Panels bleiben lesbar) */
 .ped-bg { isolation: isolate; }
@@ -455,14 +454,6 @@ a.ped-arrow:hover { background: #ff6b35; border-color: #ff6b35; color: #0b1820; 
     border: 1px solid rgba(255, 255, 255, 0.10);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
-}
-.ped-num {
-    position: absolute;
-    top: clamp(1.2rem, 2vw, 2rem); right: clamp(1.4rem, 2.2vw, 2.4rem);
-    font-size: clamp(3.4rem, 6vw, 6rem);
-    font-weight: 900; line-height: 1;
-    color: rgba(255, 255, 255, 0.06);
-    letter-spacing: -0.03em;
 }
 .ped-tag {
     font-size: 0.72rem; font-weight: 600; letter-spacing: 0.22em;

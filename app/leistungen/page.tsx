@@ -183,7 +183,6 @@ export default function LeistungenPage() {
             <div className="lsy-system">
                 <LeistungSystem
                     id="klarheit"
-                    index="01"
                     titel="Wissen, wohin es gehen soll."
                     lead="Positionierung, Zielgruppe, Botschaft und Markenstrategie schaffen die Richtung."
                     reihen={KLARHEIT.reihen}
@@ -192,7 +191,6 @@ export default function LeistungenPage() {
                 <LeistungDock />
                 <LeistungSystem
                     id="charakter"
-                    index="02"
                     titel="Eine Richtung bekommt eine Form."
                     lead="Corporate Design, Typografie, Farbe und Bildwelt machen die Marke erkennbar."
                     reihen={CHARAKTER.reihen}
@@ -201,7 +199,6 @@ export default function LeistungenPage() {
                 <LeistungDock />
                 <LeistungSystem
                     id="praesenz"
-                    index="03"
                     titel="Die Marke wird sichtbar."
                     lead="Webdesign, Websites, Fotografie, Film, Video und 3D machen die Marke konkret."
                     reihen={PRAESENZ.reihen}
@@ -210,7 +207,6 @@ export default function LeistungenPage() {
                 <LeistungDock />
                 <LeistungSystem
                     id="wirkung"
-                    index="04"
                     titel="Sichtbarkeit wird zum Ergebnis."
                     lead="SEO, Content, Marketing, Ads und Automatisierung sorgen dafür, dass die Marke gefunden wird und Wirkung zeigt."
                     reihen={WIRKUNG.reihen}

@@ -20,12 +20,14 @@ import './HeroIceberg.css'
  *
  * Der Einstieg und die Erklaerungen der vier Ebenen (frueher die Sektion
  * „Wir arbeiten unter der Oberflaeche") stehen am selben Platz links: die
- * Headline wird nacheinander zu Strategie, Charakter, Markenpraesenz, Wirkung.
+ * Headline wird nacheinander zu Wirkung, Markenpraesenz, Charakter, Strategie.
  *
- * Die Kurzmarken liegen auf den vier Unterwasser-Segmenten des Berges (von
- * oben nach unten). Ihre Position (`x`/`y`, Anteile am Bild) stammt aus dem
- * letzten Frame; `ab` ist der Frame, ab dem die jeweilige Trennung im Clip
- * abgeschlossen ist. Wer den Clip tauscht, misst beides (und KEYS) nach.
+ * Die Reihenfolge folgt dem Berg von oben nach unten: Wirkung ist die sichtbare
+ * Spitze ueber Wasser, darunter liegen die drei Segmente bis zum Fundament
+ * (Strategie). Die Position der Kurzmarken (`x`/`y`, Anteile am Bild) stammt aus
+ * dem letzten Frame; `ab` ist der Frame, ab dem die jeweilige Ebene an der Reihe
+ * ist (passend zu den Trennungen im Clip). Wer den Clip tauscht, misst beides
+ * (und KEYS) nach.
  */
 /** Quellframes des Clips (0–192); alle Zeitangaben unten (KEYS, `ab`) beziehen sich darauf. */
 const SOURCE_FRAMES = 193
@@ -54,8 +56,8 @@ const MAX_PARALLEL = 3
  * weiter, die Trennung zur naechsten Ebene spielt dazwischen.
  */
 const KEYS: [number, number][] = [
-    [0, 0], [0.06, 0], [0.16, 62], [0.32, 68],
-    [0.4, 105], [0.54, 111],
+    [0, 0], [0.06, 0], [0.16, 24], [0.32, 30],
+    [0.4, 80], [0.54, 90],
     [0.62, 140], [0.76, 146],
     [0.82, 168], [0.93, 176],
     [0.96, 192], [1, 192],
@@ -76,48 +78,48 @@ function frameAt(p: number): number {
 
 const LAYERS = [
     {
-        id: 'strategie',
-        name: 'Strategie',
-        role: 'gibt Richtung.',
-        intro: 'Wofür Sie stehen. Wen Sie erreichen. Warum Sie gewählt werden.',
-        text: 'Wir schärfen Positionierung, Zielgruppe, Botschaft und Markenarchitektur. Sie sind die Grundlage für alles, was danach sichtbar wird.',
-        services: 'Positionierung · Zielgruppen · Botschaften · Markenarchitektur',
-        href: '/leistungen#klarheit',
-        linkLabel: 'Mehr über Markenstrategie',
-        x: 0.52, y: 0.42, ab: 62,
-    },
-    {
-        id: 'charakter',
-        name: 'Charakter',
-        role: 'gibt Form.',
-        intro: 'Eine erkennbare Form für Haltung, Sprache und Bildwelt.',
-        text: 'Aus der strategischen Richtung wird eine visuelle Identität, die man wiedererkennt, online wie gedruckt.',
-        services: 'Corporate Design · Art Direction · Sprache · Bildwelt',
-        href: '/leistungen#charakter',
-        linkLabel: 'Mehr über Corporate Design',
-        x: 0.53, y: 0.555, ab: 105,
+        id: 'wirkung',
+        name: 'Wirkung',
+        role: 'bringt Ergebnisse.',
+        intro: 'Die richtige Botschaft muss die richtigen Menschen erreichen.',
+        text: 'Marketing, SEO, Content, Ads und Automatisierung bringen die Marke dorthin. Das trägt, wenn unter der Oberfläche Auftritt und Fundament stimmen.',
+        services: 'SEO · Marketing · Ads · Automatisierung',
+        href: '/leistungen#wirkung',
+        linkLabel: 'Mehr über Sichtbarkeit',
+        x: 0.553, y: 0.27, ab: 12,
     },
     {
         id: 'markenpraesenz',
         name: 'Markenpräsenz',
         role: 'macht sichtbar.',
         intro: 'Eine Marke hilft nur, wenn man sie sieht.',
-        text: 'Website, Fotografie, Film, Video und 3D machen die Marke konkret.',
+        text: 'Hinter jeder Wirkung steht ein sichtbarer Auftritt. Website, Fotografie, Film, Video und 3D machen die Marke konkret.',
         services: 'Website · Fotografie · Film & Video · 3D · Content',
         href: '/leistungen#praesenz',
         linkLabel: 'Mehr über digitale Präsenz',
-        x: 0.56, y: 0.675, ab: 140,
+        x: 0.537, y: 0.41, ab: 62,
     },
     {
-        id: 'wirkung',
-        name: 'Wirkung',
-        role: 'bringt Ergebnisse.',
-        intro: 'Die richtige Botschaft muss die richtigen Menschen erreichen.',
-        text: 'Wenn Fundament und Auftritt stimmen, können Marketing, SEO, Content, Ads und Automatisierung darauf aufbauen.',
-        services: 'SEO · Marketing · Ads · Automatisierung',
-        href: '/leistungen#wirkung',
-        linkLabel: 'Mehr über Sichtbarkeit',
-        x: 0.605, y: 0.8, ab: 168,
+        id: 'charakter',
+        name: 'Charakter',
+        role: 'gibt Form.',
+        intro: 'Eine erkennbare Form für Haltung, Sprache und Bildwelt.',
+        text: 'Damit der Auftritt wiedererkannt wird, online wie gedruckt, braucht er eine visuelle Identität. Sie folgt der strategischen Richtung.',
+        services: 'Corporate Design · Art Direction · Sprache · Bildwelt',
+        href: '/leistungen#charakter',
+        linkLabel: 'Mehr über Corporate Design',
+        x: 0.53, y: 0.555, ab: 125,
+    },
+    {
+        id: 'strategie',
+        name: 'Strategie',
+        role: 'gibt Richtung.',
+        intro: 'Wofür Sie stehen. Wen Sie erreichen. Warum Sie gewählt werden.',
+        text: 'Wir schärfen Positionierung, Zielgruppe, Botschaft und Markenarchitektur. Sie sind das Fundament für alles, was darüber sichtbar wird.',
+        services: 'Positionierung · Zielgruppen · Botschaften · Markenarchitektur',
+        href: '/leistungen#klarheit',
+        linkLabel: 'Mehr über Markenstrategie',
+        x: 0.58, y: 0.72, ab: 160,
     },
 ]
 
@@ -299,7 +301,7 @@ export default function HeroIceberg() {
                                     className={`hi-tag${layerStep > i || ended ? ' is-on' : ''}${layerStep === i + 1 && !ended ? ' is-active' : ''}`}
                                     style={{ left: `${l.x * 100}%`, top: `${l.y * 100}%` }}
                                 >
-                                    <span className="hi-tag-name"><i>{String(i + 1).padStart(2, '0')}</i> {l.name}</span>
+                                    <span className="hi-tag-name">{l.name}</span>
                                     <span className="hi-tag-line" aria-hidden="true" />
                                 </li>
                             ))}
@@ -328,10 +330,9 @@ export default function HeroIceberg() {
                         </div>
 
                         {/* Eine Erklaerung pro Ebene am selben Platz wie der Einstieg:
-                            die Headline wird nacheinander zu Strategie, Charakter … */}
+                            die Headline wird nacheinander zu Wirkung, Markenpräsenz … */}
                         {LAYERS.map((l, i) => (
                             <div key={l.id} className={`hi-panel${layerStep === i + 1 && !ended ? ' is-active' : ''}`}>
-                                <p className="hi-panel-nr">{String(i + 1).padStart(2, '0')} / 04</p>
                                 <h2 className="hi-panel-h">
                                     {l.name}<br /><strong>{l.role}</strong>
                                 </h2>

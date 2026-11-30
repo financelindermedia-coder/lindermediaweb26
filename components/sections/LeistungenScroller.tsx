@@ -31,7 +31,6 @@ const ARROW = (
 
 const STUFEN = [
     {
-        num: '01',
         title: 'Klarheit',
         quote: 'Wissen, wohin es gehen soll.',
         text: 'Positionierung, Zielgruppe, Botschaft und Markenstrategie schaffen die Richtung.',
@@ -39,7 +38,6 @@ const STUFEN = [
         href: '#klarheit',
     },
     {
-        num: '02',
         title: 'Charakter',
         quote: 'Eine Richtung bekommt eine Form.',
         text: 'Corporate Design, Typografie, Farbe und Bildwelt machen die Marke erkennbar.',
@@ -47,7 +45,6 @@ const STUFEN = [
         href: '#charakter',
     },
     {
-        num: '03',
         title: 'Präsenz',
         quote: 'Die Marke wird sichtbar.',
         text: 'Webdesign, Websites, Fotografie, Film, Video und 3D übersetzen die Marke in konkrete Erlebnisse.',
@@ -55,7 +52,6 @@ const STUFEN = [
         href: '#praesenz',
     },
     {
-        num: '04',
         title: 'Wirkung',
         quote: 'Sichtbarkeit wird zum Ergebnis.',
         text: 'SEO, Content, Marketing, Ads und Automatisierung sorgen dafür, dass die Marke gefunden wird und etwas bewegt.',
@@ -133,10 +129,9 @@ export default function LeistungenScroller() {
                         </div>
 
                         {STUFEN.map((s, i) => (
-                            <Fragment key={s.num}>
+                            <Fragment key={s.title}>
                                 <Wegstueck hoch={i % 2 === 0} />
                                 <article className="ped-panel ped-glass">
-                                    <span className="ped-num">{s.num}</span>
                                     <h3 className="ped-title">{s.title}</h3>
                                     <p className="ped-quote">{s.quote}</p>
                                     <p className="ped-steptext">{s.text}</p>
