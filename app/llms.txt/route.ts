@@ -29,7 +29,7 @@ ${CORE_SERVICES.map((s) => `- ${s.name}: ${s.description}`).join('\n')}
 
 - [Startseite](${SITE_URL}/): Vorgehen, Projekte, häufige Fragen
 - [Methode (Eisberg-Modell)](${SITE_URL}/methode): die vier Ebenen Wirkung, Markenpräsenz, Charakter, Strategie erklärt
-- [Leistungen](${SITE_URL}/leistungen): Strategie, Charakter, Markenpräsenz, Wirkung im Detail
+- [Leistungen](${SITE_URL}/leistungen): Wirkung, Markenpräsenz, Charakter, Strategie im Detail
 - [Referenzen](${SITE_URL}/referenzen): ausgewählte Projekte
 ${FALLSTUDIEN.map((f) => `- [${f.name}](${SITE_URL}${f.fallstudie}): ${f.teaser}`).join('\n')}
 
