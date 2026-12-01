@@ -34,7 +34,6 @@ export default function FragenSection() {
                                     onClick={() => setOpen(on ? null : i)}
                                     aria-expanded={on}
                                 >
-                                    <span className="mfx-step-num">{String(i + 1).padStart(2, '0')}</span>
                                     <span className="mfx-step-label">{item.q}</span>
                                     <span className="mfx-step-plus">+</span>
                                 </button>

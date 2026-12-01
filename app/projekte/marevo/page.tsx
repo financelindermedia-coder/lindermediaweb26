@@ -78,7 +78,6 @@ export default function MarevoPage() {
             </div>
 
             <CaseHero
-                index="01"
                 kicker="Entwurf · Markenentwicklung · Leitidee · Bildwelt · Screendesign"
                 headline={<>Weiter<br /><strong>statt schneller.</strong></>}
                 meta="Marèvo · Segelyacht im Premium-Segment"
@@ -96,7 +95,6 @@ export default function MarevoPage() {
             />
 
             <CaseChapter
-                index="02"
                 eyebrow="Ausgangslage"
                 headline={<>Wenn alle mit denselben<br /><strong>Zahlen werben.</strong></>}
                 text={[
@@ -108,7 +106,6 @@ export default function MarevoPage() {
 
             <CaseSideScroll>
                 <CaseChapter
-                    index="03"
                     eyebrow="Strategischer Gedanke"
                     headline={<>Nicht schneller um jeden Preis.<br /><strong>Weiter, weil alles zusammenpasst.</strong></>}
                     text={[
@@ -127,7 +124,6 @@ export default function MarevoPage() {
                 </CaseChapter>
 
                 <CaseChapter
-                    index="04"
                     eyebrow="Maßnahmen"
                     headline={<>Eine Haltung,<br /><strong>übersetzt in einen Auftritt.</strong></>}
                     image="/images/case-marevo-bg-heck.webp"
@@ -156,7 +152,6 @@ export default function MarevoPage() {
                 </CaseChapter>
 
                 <CaseChapter
-                    index="05"
                     eyebrow="Screendesign"
                     headline={<>Die Leitidee<br /><strong>im Auftakt.</strong></>}
                     wide
@@ -169,7 +164,6 @@ export default function MarevoPage() {
                 </CaseChapter>
 
                 <CaseChapter
-                    index="06"
                     eyebrow="Ergebnis"
                     headline={<>Sichtbar ist<br /><strong>der Entwurf.</strong></>}
                     text={[

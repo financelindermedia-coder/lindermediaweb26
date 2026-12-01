@@ -199,7 +199,7 @@ export default function KompetenzSection() {
                     <div className="kmp-caps" aria-live="polite">
                         {FELDER.map((f, i) => (
                             <p key={f.nr} className={`kmp-cap${i === aktiv ? ' is-on' : ''}`}>
-                                <span className="kmp-cap-nr">{f.nr}</span>
+                                
                                 <strong>{f.name}</strong>
                                 {f.text}
                             </p>

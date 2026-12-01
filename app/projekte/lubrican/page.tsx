@@ -66,7 +66,6 @@ export default function LubriCanPage() {
             </div>
 
             <CaseHero
-                index="01"
                 kicker="Case Study · Branding · Produktinszenierung · Onlineshop"
                 headline={<>Wirkung zuerst.<br /><strong>Technik, wenn sie Orientierung gibt.</strong></>}
                 meta="LubriCan · Produkt- und Markenauftritt"
@@ -82,7 +81,6 @@ export default function LubriCanPage() {
             />
 
             <CaseChapter
-                index="02"
                 eyebrow="Ausgangslage"
                 headline={<>Orientierung schaffen,<br /><strong>ohne Tiefe zu verlieren.</strong></>}
                 text={[
@@ -96,7 +94,6 @@ export default function LubriCanPage() {
 
             <CaseSideScroll>
                 <CaseChapter
-                    index="03"
                     eyebrow="Strategischer Gedanke"
                     headline={<>Wirkung zuerst,<br /><strong>Technik dort, wo sie hilft.</strong></>}
                     text={[
@@ -111,7 +108,6 @@ export default function LubriCanPage() {
                 </CaseChapter>
 
                 <CaseChapter
-                    index="04"
                     eyebrow="Maßnahmen"
                     headline={<>Von der Leitlinie<br /><strong>zum Produkt- und Shopauftritt.</strong></>}
                     wide
@@ -133,7 +129,6 @@ export default function LubriCanPage() {
                 </CaseChapter>
 
                 <CaseChapter
-                    index="05"
                     eyebrow="Produktdarstellung"
                     headline={<>Das Produkt<br /><strong>neben der Technik.</strong></>}
                     wide
@@ -146,7 +141,6 @@ export default function LubriCanPage() {
                 </CaseChapter>
 
                 <CaseChapter
-                    index="06"
                     eyebrow="Onlineshop"
                     headline={<>Der Shop<br /><strong>als Informationsweg.</strong></>}
                     wide
@@ -159,7 +153,6 @@ export default function LubriCanPage() {
                 </CaseChapter>
 
                 <CaseChapter
-                    index="07"
                     eyebrow="Ergebnis"
                     headline={<>Ein zusammenhängender<br /><strong>Marken- und Produktauftritt.</strong></>}
                     text={[

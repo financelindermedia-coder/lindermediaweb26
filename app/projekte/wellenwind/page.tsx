@@ -63,7 +63,6 @@ export default function WellenwindPage() {
             </div>
 
             <CaseHero
-                index="01"
                 kicker="Projektarchiv · Markenstrategie · Onlineshop · Content"
                 headline={<>Eine Marke für<br /><strong>Küste und Alltag.</strong></>}
                 meta="Wellenwind · Sea-licious Funwear"
@@ -79,7 +78,6 @@ export default function WellenwindPage() {
             />
 
             <CaseChapter
-                index="02"
                 eyebrow="Ausgangslage"
                 headline={<>Erkennbar werden,<br /><strong>ohne über den Preis zu gehen.</strong></>}
                 text={[
@@ -90,7 +88,6 @@ export default function WellenwindPage() {
             </CaseChapter>
 
             <CaseChapter
-                index="03"
                 eyebrow="Strategischer Gedanke"
                 headline={<>Nicht nur maritim.<br /><strong>Sondern eine Haltung.</strong></>}
                 text={[
@@ -104,7 +101,6 @@ export default function WellenwindPage() {
             </CaseChapter>
 
             <CaseChapter
-                index="04"
                 eyebrow="Maßnahmen"
                 headline={<>Dieselbe Haltung<br /><strong>an jedem Kontaktpunkt.</strong></>}
                 wide
@@ -133,7 +129,6 @@ export default function WellenwindPage() {
             </CaseChapter>
 
             <CaseChapter
-                index="05"
                 eyebrow="Ergebnis"
                 headline={<>Ein zusammenhängender<br /><strong>Markenauftritt.</strong></>}
                 text={[

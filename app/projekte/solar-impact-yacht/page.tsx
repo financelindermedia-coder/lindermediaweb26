@@ -60,7 +60,6 @@ export default function SolarImpactPage() {
             </div>
 
             <CaseHero
-                index="01"
                 kicker="Projektarchiv · Markenstrategie · Positionierung"
                 headline={<>Nicht als Yachtbauer.<br /><strong>Als Technologieunternehmen.</strong></>}
                 text="Die Positionierung stellte die mögliche Bedeutung für die Schifffahrt vor die technische Bauweise."
@@ -75,7 +74,6 @@ export default function SolarImpactPage() {
             />
 
             <CaseChapter
-                index="02"
                 eyebrow="Ausgangslage"
                 headline={<>Eine Technologie,<br />die ihren Platz erst<br /><strong>finden musste.</strong></>}
                 text={[
@@ -88,7 +86,6 @@ export default function SolarImpactPage() {
 
             <CaseSideScroll>
                 <CaseChapter
-                    index="03"
                     eyebrow="Strategischer Gedanke"
                     headline={<>Mit der Veränderung beginnen,<br /><strong>nicht mit der Bauweise.</strong></>}
                     text={[
@@ -102,7 +99,6 @@ export default function SolarImpactPage() {
                 </CaseChapter>
 
                 <CaseChapter
-                    index="04"
                     eyebrow="Maßnahmen"
                     headline={<>Aus der Entscheidung<br /><strong>wurde eine Leitlinie.</strong></>}
                     image="/images/case-solarimpact-keyfacts.webp"
@@ -122,7 +118,6 @@ export default function SolarImpactPage() {
                 </CaseChapter>
 
                 <CaseChapter
-                    index="05"
                     eyebrow="Ergebnis"
                     headline={<>Eine neue Perspektive<br /><strong>auf die Schifffahrt.</strong></>}
                     image="/images/case-solarimpact-unterwasser.webp"

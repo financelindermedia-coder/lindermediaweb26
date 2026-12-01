@@ -68,7 +68,6 @@ export default function SchaafPage() {
             </div>
 
             <CaseHero
-                index="01"
                 kicker="Case Study · Markenstrategie · Webstrategie · Screendesign · 3D-Visualisierung · Produktfotografie · Marketing"
                 headline={<>Produkte, die<br /><strong>für sich sprechen.</strong></>}
                 meta="Schaaf Yachtbau"
@@ -84,7 +83,6 @@ export default function SchaafPage() {
             />
 
             <CaseChapter
-                index="02"
                 eyebrow="Die Ausgangslage"
                 headline={<>Ein Produkt mit Charakter.<br /><strong>Ein Auftritt mit Anspruch.</strong></>}
                 text={[
@@ -98,7 +96,6 @@ export default function SchaafPage() {
 
             <CaseSideScroll>
                 <CaseChapter
-                    index="03"
                     eyebrow="Die Strategie"
                     headline={<>Qualität<br /><strong>sichtbar machen.</strong></>}
                     text={[
@@ -111,7 +108,6 @@ export default function SchaafPage() {
                 />
 
                 <CaseChapter
-                    index="04"
                     eyebrow="Der digitale Auftritt"
                     headline={<>Eine Website,<br /><strong>die das Produkt versteht.</strong></>}
                     text={[
@@ -125,7 +121,6 @@ export default function SchaafPage() {
                 />
 
                 <CaseChapter
-                    index="05"
                     eyebrow="Produktvisualisierung"
                     headline={<>Sichtbar,<br /><strong>bevor es schwimmt.</strong></>}
                     text={[
@@ -139,7 +134,6 @@ export default function SchaafPage() {
                 />
 
                 <CaseChapter
-                    index="06"
                     eyebrow="Produktfotografie"
                     headline={<>Details, die<br /><strong>den Unterschied machen.</strong></>}
                     text={[
@@ -152,7 +146,6 @@ export default function SchaafPage() {
                 />
 
                 <CaseChapter
-                    index="07"
                     eyebrow="Marketing und Kommunikation"
                     headline={<>Aus Produktqualität wird<br /><strong>Markenkommunikation.</strong></>}
                     text={[
@@ -165,7 +158,6 @@ export default function SchaafPage() {
                 />
 
                 <CaseChapter
-                    index="08"
                     eyebrow="Das Ergebnis"
                     headline={<>Ein Auftritt<br /><strong>aus einem Guss.</strong></>}
                     text={[

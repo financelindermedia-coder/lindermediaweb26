@@ -164,7 +164,7 @@ function Karte({ t, gross }: { t: Teaser; gross?: boolean }) {
                 <div className="pj-scrim" aria-hidden="true" />
             </div>
             <div className="pj-body">
-                <p className="pj-kicker"><i>{t.nr}</i> / {t.kicker}</p>
+                <p className="pj-kicker">{t.kicker}</p>
                 <h3 className="pj-name">
                     {/* Der Link spannt ueber die ganze Karte (::after); der
                         Pause-Schalter liegt davor und bleibt klickbar. */}

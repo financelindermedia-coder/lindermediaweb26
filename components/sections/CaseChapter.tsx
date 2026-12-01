@@ -120,7 +120,6 @@ function CaseVideoBg({ src }: { src: string }) {
  * Startseite.
  */
 export function CaseHero({
-    index,
     kicker,
     headline,
     meta,
@@ -131,7 +130,6 @@ export function CaseHero({
     alt,
     ki,
 }: {
-    index: string
     kicker: string
     headline: React.ReactNode
     /** Projektzeile unter der Headline, z. B. „LubriCan · Produktauftritt". */
@@ -154,9 +152,8 @@ export function CaseHero({
             {ki && <AiBadge className="csx-ai" />}
             <div className="csx-inner">
                 <div className="csx-card reveal" data-reveal>
-                    <p className="csx-num reveal" data-reveal>
-                        {index}
-                        <span className="csx-num-rule" aria-hidden="true" />
+                    <p className="csx-num reveal" data-reveal aria-hidden="true">
+                        <span className="csx-num-rule" />
                     </p>
                     <p className="csx-eye reveal" data-reveal>{kicker}</p>
                     <h1 className="csx-h1 reveal" data-reveal>{headline}</h1>
@@ -201,7 +198,7 @@ export function CaseTrio({
                         key={it.nr}
                         style={{ ['--d' as string]: `${i * 0.1}s` } as React.CSSProperties}
                     >
-                        <p className="csx-trio-label">{it.nr} / {it.label}</p>
+                        <p className="csx-trio-label">{it.label}</p>
                         <p className="csx-trio-text">{it.text}</p>
                     </div>
                 ))}
@@ -213,10 +210,9 @@ export function CaseTrio({
 /**
  * Nummeriertes Kapitel. `flip` stellt das Bild nach links und den Text nach
  * rechts – im Wechsel gelesen bleibt die Strecke in Bewegung.
- * `children` steht unter dem Text, dort haengen die Karten der Kapitel 03/04.
+ * `children` steht unter dem Text, dort haengen zum Beispiel Karten.
  */
 export default function CaseChapter({
-    index,
     eyebrow,
     headline,
     text,
@@ -229,7 +225,6 @@ export default function CaseChapter({
     wide,
     children,
 }: {
-    index: string
     eyebrow: string
     headline: React.ReactNode
     text?: string[]
@@ -258,9 +253,8 @@ export default function CaseChapter({
             {ki && <AiBadge className="csx-ai" />}
             <div className="csx-inner">
                 <div className="csx-body">
-                    <p className="csx-num reveal" data-reveal>
-                        {index}
-                        <span className="csx-num-rule" aria-hidden="true" />
+                    <p className="csx-num reveal" data-reveal aria-hidden="true">
+                        <span className="csx-num-rule" />
                     </p>
                     <p className="csx-eye reveal" data-reveal>{eyebrow}</p>
                     <h2 className="csx-h2 reveal" data-reveal>{headline}</h2>
@@ -532,9 +526,8 @@ export function CaseMassnahmen({
 }) {
     return (
         <ol className="csx-mass">
-            {items.map((m, i) => (
+            {items.map((m) => (
                 <li className="csx-mass-item reveal" data-reveal key={m.titel}>
-                    <span className="csx-mass-nr" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
                     <h3 className="csx-mass-h">{m.titel}</h3>
                     <p className="csx-mass-p">{m.text}</p>
                     {m.children}

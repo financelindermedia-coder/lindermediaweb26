@@ -84,7 +84,6 @@ export default function NovodexPage() {
             </div>
 
             <CaseHero
-                index="01"
                 kicker="NOVODEX · Markenentwicklung · Corporate Identity · Markenarchitektur · Digital Experience"
                 headline={<>Von der Idee zur<br /><strong>eigenständigen Marke.</strong></>}
                 text="Ein Logo allein macht noch keine Marke. Dazu gehören eine klare Identität, eine durchdachte Positionierung und ein Auftritt, an dem man Werte und Leistungen erkennt."
@@ -100,7 +99,6 @@ export default function NovodexPage() {
             />
 
             <CaseChapter
-                index="02"
                 eyebrow="Ausgangslage"
                 headline={<>Eine neue Marke braucht<br /><strong>ein klares Fundament.</strong></>}
                 text={[
@@ -114,7 +112,6 @@ export default function NovodexPage() {
             />
 
             <CaseChapter
-                index="03"
                 eyebrow="Markenstrategie & Positionierung"
                 headline={<>Erst die Strategie.<br /><strong>Dann das Erscheinungsbild.</strong></>}
                 text={[
@@ -139,7 +136,6 @@ export default function NovodexPage() {
             </CaseChapter>
 
             <CaseChapter
-                index="04"
                 eyebrow="Naming & Markenidentität"
                 headline={<>Ein Name mit<br /><strong>eigenständigem Charakter.</strong></>}
                 text={[
@@ -164,7 +160,6 @@ export default function NovodexPage() {
             </CaseChapter>
 
             <CaseChapter
-                index="05"
                 eyebrow="Corporate Design"
                 headline={<>Eine visuelle Sprache für<br /><strong>Qualität und Präzision.</strong></>}
                 text={[
@@ -189,7 +184,6 @@ export default function NovodexPage() {
             </CaseChapter>
 
             <CaseChapter
-                index="06"
                 eyebrow="Webdesign & digitale Markenpräsenz"
                 headline={<>Die Marke wird<br /><strong>digital erlebbar.</strong></>}
                 text={[
@@ -203,7 +197,6 @@ export default function NovodexPage() {
             />
 
             <CaseChapter
-                index="07"
                 eyebrow="Digitale Prozesse & Customer Experience"
                 headline={<>Vom ersten Kontakt bis<br /><strong>zum fertigen Yachtdeck.</strong></>}
                 text={[
@@ -227,7 +220,6 @@ export default function NovodexPage() {
             </CaseChapter>
 
             <CaseChapter
-                index="08"
                 eyebrow="Ergebnis"
                 headline={<>Eine Marke. Ein konsistenter Auftritt.<br /><strong>Eine klare Richtung.</strong></>}
                 text={[
